@@ -1,0 +1,10 @@
+$ curl -s https://api.github.com/repos/Topdeveloper1234/expressBookReviews | jq '{full_name, html_url, fork, parent: .parent.full_name, parent_url: .parent.html_url}'
+
+{
+  "full_name": "Topdeveloper1234/expressBookReviews",
+  "html_url": "https://github.com/Topdeveloper1234/expressBookReviews",
+  "fork": true,
+  "parent": "ibm-developer-skills-network/expressBookReviews",
+  "parent_url": "https://github.com/ibm-developer-skills-network/expressBookReviews"
+}
+

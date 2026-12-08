@@ -1,0 +1,3 @@
+$ curl -s -X POST localhost:5000/register -H 'Content-Type: application/json' -d '{"username":"danyal","password":"pass123"}'
+
+{"message":"User successfully registered. Now you can login"}
